@@ -1,0 +1,20 @@
+:root {
+  --color-bg: #0b0a09;
+  --color-bg-accent: #151311;
+  --color-fg: #f2e9dd;
+  --color-muted: #c0b6a8;
+  --color-accent: #d97b1a;
+  --color-divider: #1f1c19;
+  --color-glow: rgba(217, 123, 26, 0.3);
+  --radius-base: 0.75rem;
+  --transition-base: 0.3s ease;
+}
+
+[data-codemode="on"] {
+  --color-bg: #000000;
+  --color-fg: #00ff66;
+  --color-muted: #00cc55;
+  --color-accent: #00ff66;
+  --color-divider: #003300;
+  --color-glow: rgba(0, 255, 102, 0.35);
+}
